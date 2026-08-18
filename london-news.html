@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latest London News</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            color: white;
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .subtitle {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 25px;
+            margin-bottom: 30px;
+        }
+
+        .news-card {
+            background: white;
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+
+        .news-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+        }
+
+        .news-card h2 {
+            color: #333;
+            font-size: 1.3em;
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+
+        .news-source {
+            color: #667eea;
+            font-weight: 600;
+            font-size: 0.9em;
+            margin-bottom: 8px;
+        }
+
+        .news-time {
+            color: #999;
+            font-size: 0.85em;
+            margin-bottom: 12px;
+        }
+
+        .news-excerpt {
+            color: #666;
+            line-height: 1.6;
+            font-size: 0.95em;
+        }
+
+        .category-tag {
+            display: inline-block;
+            background: #f0f0f0;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.8em;
+            margin-top: 10px;
+            color: #666;
+        }
+
+        .breaking {
+            border-left: 4px solid #e74c3c;
+        }
+
+        .breaking .category-tag {
+            background: #e74c3c;
+            color: white;
+        }
+
+        footer {
+            text-align: center;
+            color: white;
+            padding: 20px;
+            font-size: 0.9em;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📰 Latest London News</h1>
+            <p class="subtitle">Updated: July 4, 2026</p>
+        </header>
+
+        <div class="news-grid">
+            <div class="news-card breaking">
+                <div class="news-source">CNN</div>
+                <div class="news-time">6 hours ago</div>
+                <h2>Prince Harry to visit London without Meghan and children</h2>
+                <p class="news-excerpt">Prince Harry will not bring Meghan and children on London trip amid dispute over security arrangements.</p>
+                <span class="category-tag">BREAKING</span>
+            </div>
+
+            <div class="news-card">
+                <div class="news-source">The Guardian</div>
+                <div class="news-time">2 hours ago</div>
+                <h2>Thousands march through central London for Pride 2026</h2>
+                <p class="news-excerpt">Supporting Pride London 'more important than ever', attendees say as thousands line streets for joyous parade.</p>
+                <span class="category-tag">Events</span>
+            </div>
+
+            <div class="news-card">
+                <div class="news-source">Sky News</div>
+                <div class="news-time">22 hours ago</div>
+                <h2>Two Romanians jailed for stabbing Iranian journalist in London</h2>
+                <p class="news-excerpt">Two men recruited by Iran jailed for stabbing Iranian TV presenter on London street.</p>
+                <span class="category-tag">Crime</span>
+            </div>
+
+            <div class="news-card">
+                <div class="news-source">BBC</div>
+                <div class="news-time">Yesterday</div>
+                <h2>Man, 22, fatally stabbed in west London named as Haruun Hassan</h2>
+                <p class="news-excerpt">Police investigations continue into fatal stabbing incident in west London.</p>
+                <span class="category-tag">Crime</span>
+            </div>
+
+            <div class="news-card">
+                <div class="news-source">Louder</div>
+                <div class="news-time">9 hours ago</div>
+                <h2>Metallica bring legendary songs to London Stadium</h2>
+                <p class="news-excerpt">When the kings of metal knuckle down, they deserve their crowns: Metallica bring incredible support acts to night one of their London takeover.</p>
+                <span class="category-tag">Entertainment</span>
+            </div>
+
+            <div class="news-card">
+                <div class="news-source">London Evening Standard</div>
+                <div class="news-time">4 hours ago</div>
+                <h2>Two men spared jail after 'fishing for Jews' in North London anti-Semitic attack</h2>
+                <p class="news-excerpt">Two men given suspended sentences after filming themselves going 'fishing for Jews' in London.</p>
+                <span class="category-tag">Crime</span>
+            </div>
+
+            <div class="news-card">
+                <div class="news-source">British Transport Police</div>
+                <div class="news-time">2 days ago</div>
+                <h2>Images released after man sexually assaults two women at London Bridge</h2>
+                <p class="news-excerpt">Officers believe the man in this image could have information that may assist their enquiries.</p>
+                <span class="category-tag">Crime</span>
+            </div>
+
+            <div class="news-card">
+                <div class="news-source">Financial Times</div>
+                <div class="news-time">Yesterday</div>
+                <h2>PwC picks Canary Wharf for new London office</h2>
+                <p class="news-excerpt">PwC UK to expand London property footprint with 350,000 sq ft at One Eden, Canary Wharf.</p>
+                <span class="category-tag">Business</span>
+            </div>
+
+            <div class="news-card">
+                <div class="news-source">BBC</div>
+                <div class="news-time">Yesterday</div>
+                <h2>London bus crashes into North Kensington home</h2>
+                <p class="news-excerpt">The bus that crashed into a property in North Kensington has now been removed, with works taking place to remove any remaining debris.</p>
+                <span class="category-tag">Local</span>
+            </div>
+
+            <div class="news-card">
+                <div class="news-source">London Evening Standard</div>
+                <div class="news-time">12 hours ago</div>
+                <h2>Council tax bombshell: Bills 'to rise 54%' in flagship London borough</h2>
+                <p class="news-excerpt">Flagship London borough hit by Labour funding reforms facing massive council tax increase.</p>
+                <span class="category-tag">Politics</span>
+            </div>
+
+            <div class="news-card">
+                <div class="news-source">Time Out</div>
+                <div class="news-time">Yesterday</div>
+                <h2>One of London's Major Airports is Getting Night Trains for the First Time</h2>
+                <p class="news-excerpt">New overnight rail connections set to transform airport accessibility.</p>
+                <span class="category-tag">Transport</span>
+            </div>
+
+            <div class="news-card">
+                <div class="news-source">Dezeen</div>
+                <div class="news-time">2 days ago</div>
+                <h2>Sunken lightwells illuminate partially submerged London home</h2>
+                <p class="news-excerpt">Stylus Architects design innovative partially submerged London residence with unique lighting solutions.</p>
+                <span class="category-tag">Architecture</span>
+            </div>
+        </div>
+
+        <footer>
+            <p>News aggregated from Google News • London region</p>
+        </footer>
+    </div>
+</body>
+</html>

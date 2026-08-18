@@ -1,0 +1,6 @@
+[2026-07-04T19:54:35.115Z] [log] %c%s color: red; background: yellow; font-size: 24px; WARNING!
+[2026-07-04T19:54:35.116Z] [log] %c%s font-size: 18px; Using this console may allow attackers to impersonate you and steal your information using an attack called Self-XSS.
+Do not enter or paste code that you don't understand.
+[2026-07-04T19:54:46.788Z] [log] %c%s color: red; background: yellow; font-size: 24px; WARNING!
+[2026-07-04T19:54:46.788Z] [log] %c%s font-size: 18px; Using this console may allow attackers to impersonate you and steal your information using an attack called Self-XSS.
+Do not enter or paste code that you don't understand.

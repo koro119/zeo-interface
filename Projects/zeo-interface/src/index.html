@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ZEO</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="chrome">
+    <span class="box mono">ZEO OS 2.0</span>
+    <span class="mid"></span>
+    <span class="lbl">command deck</span>
+    <span class="mid"></span>
+    <span class="rev mono">REV 2.0 <span class="tri"></span></span>
+  </div>
+
+  <div class="hero">
+    <div class="wordmark"><span class="slash">/</span>ZEO</div>
+    <div class="tagwrap">
+      <div class="fig">FIG.01 — the operating layer</div>
+      <p>Your <b>personal agentic OS</b>. Files, mail, and a living knowledge graph — one deck.</p>
+    </div>
+  </div>
+  <div class="rule"></div>
+
+  <div class="deck">
+    <div class="panel">
+      <h4>vault <span>·01</span></h4>
+      <div class="stat"><div class="n" id="statNotes">0</div><div class="k">notes</div></div>
+      <div class="stat"><div class="n" id="statLinks">0</div><div class="k">links</div></div>
+      <div class="stat"><div class="n" id="statMocs">0</div><div class="k">maps of content</div></div>
+      <div class="stat"><div class="n"><em>12</em></div><div class="k">promos triaged</div></div>
+      <div class="lbl" style="margin-top:auto" id="vaultLive">live · Zettelkasten/</div>
+    </div>
+
+    <div class="center">
+      <span class="tag lbl">knowledge graph</span>
+      <span class="clock mono" id="clock">16:22</span>
+      <canvas id="graph"></canvas>
+      <div class="hero-metric">
+        <div class="big" id="count">0</div>
+        <div class="cap">words in vault</div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h4>activity <span id="pipe">live</span></h4>
+      <div class="log" id="log"></div>
+    </div>
+  </div>
+
+  <div class="composer">
+    <div class="field">
+      <input id="input" type="text" placeholder="Message ZEO…" aria-label="Message ZEO" autocomplete="off" />
+      <button class="btn speaker on" id="speaker" title="ZEO voice: on" aria-label="Toggle ZEO voice">&#128266;</button>
+      <button class="btn mic" id="mic" title="Click to record, click to stop" aria-label="Record voice">&#127908;</button>
+      <button class="btn send" id="send" aria-label="Send">&#8593;</button>
+    </div>
+  </div>
+
+  <div class="foot">
+    <div class="nav-group">
+      <button class="nav-btn" id="prevSheet" aria-label="Previous sheet">←</button>
+      <span class="lbl" id="sheetIndicator">sheet 01 / 07</span>
+      <button class="nav-btn" id="nextSheet" aria-label="Next sheet">→</button>
+    </div>
+    <span class="mid"></span>
+    <span class="lbl" id="tokens">tokens: 0</span>
+    <span class="mid"></span>
+    <span class="lbl">local voice · claude subscription</span>
+    <span class="mid"></span>
+    <span class="live off" id="status"><span class="dot"></span><span id="statusText">CONNECTING</span></span>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

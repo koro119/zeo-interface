@@ -1,0 +1,12 @@
+{
+  "name": "zeo-agent-sidecar",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Node sidecar that runs the Claude Agent SDK for ZEO. M0: echo. M1: query() loop.",
+  "main": "index.js",
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.1",
+    "zod": "^4.4"
+  }
+}
